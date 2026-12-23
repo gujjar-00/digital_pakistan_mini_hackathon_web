@@ -1,16 +1,12 @@
-# Do not write people's names, phone numbers or emails here.
+team_name: Taleem Ghar
+problem: 4
+principle: Education
+live_url:
 
-team_name: WRITE HERE           # for example Coders
-problem: 0                      # problem number, 1 to 8
-principle: WRITE HERE           # Quaid's principle, for example Discipline
-live_url:                       # your website link, if you have one. If not, leave it empty
-
-# Only list features that work. Aim for 4 to 7.
 features:
-  - WRITE HERE
-  - WRITE HERE
-  - WRITE HERE
-  - WRITE HERE
+  - Subject-wise learning materials
+  - Educational lessons
+  - Practice quizzes
+  - Quiz results
 
-# Tools you used and what for, or "none"
-ai_tools: WRITE HERE
+ai_tools: ChatGPT, Claude, Gemini - used for ideas, coding assistance, and debugging.
