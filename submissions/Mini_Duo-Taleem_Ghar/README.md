@@ -1,19 +1,28 @@
 # Project name
+Taleem Ghar
 
 ## Quaid's principle
-WRITE HERE: Which principle did you choose? What did you build differently because of it?
+We chose Education because Quaid-e-Azam believed education is important for Pakistan's progress. Our website makes learning easier and more accessible for students.
 
 ## The problem
-WRITE HERE: Who has this problem? What happens to them today?
+Students in rural and low-income areas often lack good teachers, study materials, and reliable internet.
 
 ## Our solution
-WRITE HERE: What does your project do?
+Taleem Ghar is a simple educational website where students can access lessons, study materials, and quizzes.
 
 ## Who benefits
-WRITE HERE
+- Students in rural areas.
+- Low-income students.
+- Matric and intermediate students.
 
 ## How to test it
-WRITE HERE: How to run your project, step by step, and what the judge should try. If your app needs a login, give a demo account.
+1. Open the website.
+2. Select a subject.
+3. Open a lesson.
+4. Attempt a quiz.
+5. View your result.
+
+No login required (if applicable).
 
 ## Credits
-WRITE HERE: Libraries, templates, icons, images, and where any quotes come from.
+HTML, CSS, JavaScript, and any libraries or icons used in the project.
